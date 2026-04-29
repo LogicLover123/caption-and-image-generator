@@ -1,0 +1,7 @@
+# Dependencies
+node_modules/
+
+# Secrets and credentials
+.env
+.env.local
+.env.development.local
